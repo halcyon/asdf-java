@@ -3574,6 +3574,7 @@ openjdk-28-ea+25	openjdk-28-ea+25_macos-aarch64_bin.tar.gz	https://download.java
 openjdk-28-ea+26	openjdk-28-ea+26_macos-aarch64_bin.tar.gz	https://download.java.net/java/early_access/jdk28/26/GPL/openjdk-28-ea+26_macos-aarch64_bin.tar.gz	d061206398596fe35e1925d5ed60dc59da40b4a07fdb7f44a0ec1bef80e35c28
 openjdk-28-ea+27	openjdk-28-ea+27_macos-aarch64_bin.tar.gz	https://download.java.net/java/early_access/jdk28/27/GPL/openjdk-28-ea+27_macos-aarch64_bin.tar.gz	3374996ff9bf1d239b806e4c4ffd7a1b6806b1aeaeb5428b556d5691911a5bc1
 openjdk-28-ea+28	openjdk-28-ea+28_macos-aarch64_bin.tar.gz	https://download.java.net/java/early_access/jdk28/28/GPL/openjdk-28-ea+28_macos-aarch64_bin.tar.gz	fe9ff7929aba8bfd5df7d90ef8c15fb685dd2f119de25d5c991182cfc81b9b1e
+openjdk-28-ea+29	openjdk-28-ea+29_macos-aarch64_bin.tar.gz	https://download.java.net/java/early_access/jdk28/29/GPL/openjdk-28-ea+29_macos-aarch64_bin.tar.gz	f6f2f2aed30d2439941e2fa05985449dadf7022d8868676946f57e4f15cc8983
 oracle-17	jdk-17_macos-aarch64_bin.tar.gz	https://download.oracle.com/java/17/archive/jdk-17_macos-aarch64_bin.tar.gz	b1dfa482045d871f7b4a7f64b44b6284b8bb01077c1cc3b0047061e901ffe7d3
 oracle-17.0.1	jdk-17.0.1_macos-aarch64_bin.tar.gz	https://download.oracle.com/java/17/archive/jdk-17.0.1_macos-aarch64_bin.tar.gz	8e5f240705bdf37ed831abc8c52cc05afe71721a6bc26dd977b6efd01b5ebef7
 oracle-17.0.2	jdk-17.0.2_macos-aarch64_bin.tar.gz	https://download.oracle.com/java/17/archive/jdk-17.0.2_macos-aarch64_bin.tar.gz	265b8ec9279bf91bb4fd5b4cb69acadce42e80f3462254fbb7300e4e8a1e0657
